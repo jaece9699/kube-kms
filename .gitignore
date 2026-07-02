@@ -1,0 +1,13 @@
+# Vault 실습 데이터 (실습용 로컬 스토리지, 커밋 불필요)
+vault-real/data/
+
+# 민감 정보 - 절대 커밋 금지
+unseal_keys.txt
+*.token
+
+# Python venv
+.venv/
+
+# OS/에디터 잡파일
+.DS_Store
+*.swp
